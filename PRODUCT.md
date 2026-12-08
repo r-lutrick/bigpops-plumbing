@@ -19,7 +19,7 @@ Big Pops' Plumbing is an owner-operated plumbing business. The website exists to
 3rd-generation plumber with 35+ years of experience across new construction, commercial, residential, remodels, service, and underground utilities. Master Plumber license MP# 5599. Free estimates. Based in Jacket, Missouri.
 
 ## Capabilities and Constraints
-- Services: new construction, commercial, residential, remodels, service/repair, underground utilities.
+- Services (confirmed by owner): remodels; underground utilities; excavation; new commercial & residential construction; water heaters; toilets; sinks; water and sewer repairs. Site also keeps home plumbing and commercial pages.
 - Service area: Northwest Arkansas & Southwest Missouri; home base Jacket, MO.
 - Contact: 479-490-7667, Richard@BigPopsUSA.net.
 - Undecided: hours, emergency/24-7 availability, insurance, pricing, owner's name.
