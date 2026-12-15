@@ -20,8 +20,8 @@ Big Pops' Plumbing is an owner-operated plumbing business. The website exists to
 
 ## Capabilities and Constraints
 - Services (confirmed by owner): remodels; underground utilities; excavation; new commercial & residential construction; water heaters; toilets; sinks; water and sewer repairs. Site also keeps home plumbing and commercial pages.
-- Service area: Northwest Arkansas & Southwest Missouri; home base Jacket, MO.
-- Contact: 479-490-7667, Richard@BigPopsUSA.net.
+- Service area: shown publicly as "Serving NWA and surrounding areas" (NW Arkansas & SW Missouri). No street address on the site.
+- Contact: 479-490-7667, Richard@bigpopsusa.net.
 - Undecided: hours, emergency/24-7 availability, insurance, pricing, owner's name.
 
 ## Brand Commitments

@@ -19,7 +19,7 @@
       if (missing.length) { err.textContent = 'Please add ' + missing.join(', ') + '.'; err.hidden = false; return; }
       err.hidden = true;
       const body = `Name: ${d.name}\nPhone: ${d.phone}\nJob: ${d.job}\nZIP: ${d.zip}\nPage: ${document.title}`;
-      location.href = 'mailto:Richard@BigPopsUSA.net?subject=' + encodeURIComponent('Free estimate request') + '&body=' + encodeURIComponent(body);
+      location.href = 'mailto:Richard@bigpopsusa.net?subject=' + encodeURIComponent('Free estimate request') + '&body=' + encodeURIComponent(body);
       document.getElementById('form-done').hidden = false;
     });
   }
